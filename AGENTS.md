@@ -16,3 +16,8 @@ Read `README.md`, `docs/ANGULAR_CLI_ORIGINAL.md` and
 - This is a distinct legacy codebase. Do not rewrite it as Angular 19+ just to satisfy a dependency alert; preserve functionality and separate migration work.
 - Update `docs/CHATGPT_PROJECT_HISTORY.md` at each intervention; distinguish exact user/assistant messages, reconstructed summaries and unattested timestamps.
 - Any PR opened from this branch is an optional handoff, not an instruction to deploy.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
