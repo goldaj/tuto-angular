@@ -30,3 +30,10 @@ Les autres questions/réponses et leurs horaires précis ne sont pas récupérab
 Ajout de AGENTS.md ciblé et plan de migration prudent Angular 8, dépendances historiques inchangées. Travail isolé sur `chatgpt/review-20261024`, base inchangée.
 
 **Validation et confiance** : confiance élevée sur diagnostic, moyenne sur plan dans la modification ciblée ; ne pas supposer des tests locaux exécutés. Vérifier GitHub Actions et comparer avec le travail Codex avant intégration. Ne pas fusionner automatiquement. Aucun secret ajouté.
+
+## 2026-12-26 — Vérifier hors ligne les marqueurs de navigation du tutoriel
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Le profil hors ligne accepte les sources actuelles et refuse cinq cas altérés. Aucun changement des dépendances ou de l’application. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
